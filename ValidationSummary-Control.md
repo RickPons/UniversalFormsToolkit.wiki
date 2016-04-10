@@ -1,7 +1,7 @@
 Summary control is very useful when you want to show all the errors of your form, I decided to separate this control to work outside of the AutoGenerator because you will have more flexibility to put this control in another places of your view and customize your form layout.
 
 
-*### ## ** ValidationCollection **
+* **### ValidationCollection **
   This is an ObservableCollection<AutoGenerateForm.Uwp.Models.ValidationModel> you must create a new instance o this  collection to pass all the errors to the control.
 
 
