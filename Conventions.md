@@ -18,8 +18,8 @@ For errors:
 * Student.Age= Student_Age_Error
 
 I needed to do something like this to show all the errors depending of the properties. If you want to enable auto scrolling in the ValidationSummary control you will need to pass a collection with all the errors like this.
-
-`   private async void Student_PropertyChanged(object sender, PropertyChangedEventArgs e)
+```csharp
+private async void Student_PropertyChanged(object sender, PropertyChangedEventArgs e)
         {
             if (e.PropertyName == "Validations")
                 return;
@@ -56,4 +56,4 @@ I needed to do something like this to show all the errors depending of the prope
             }
             this.Validations = new ObservableCollection<AutoGenerateForm.Uwp.Models.ValidationModel>(errors);
         }
-`
+```
