@@ -1,21 +1,21 @@
-There are some conventions to show correctly the errors of the Form and enable the autoscrolling.
+* * There are some conventions to show correctly the errors of the Form and enable the autoscrolling.
 
 ### * **Convention names**
 
 All the controls inside of the AutoGenerator are named using this pattern:
 
 For controls
-Student.Name = Student_Name
-Name=Name
-Student.Courses= Student_Courses
-Student.Age= Student_Age
+* Student.Name = Student_Name
+* Name=Name
+* Student.Courses= Student_Courses
+* Student.Age= Student_Age
 
 For errors:
 
-Student.Name = Student_Name_Error
-Name=Name_Error
-Student.Courses= Student_Courses_Error
-Student.Age= Student_Age_Error
+* Student.Name = Student_Name_Error
+* Name=Name_Error
+* Student.Courses= Student_Courses_Error
+* Student.Age= Student_Age_Error
 
 I needed to do something like this to show all the errors depending of the properties. If you want to enable auto scrolling in the ValidationSummary control you will need to pass a collection with all the errors like this.
 
